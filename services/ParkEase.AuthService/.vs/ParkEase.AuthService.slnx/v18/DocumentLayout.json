@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OneDrive - Innovative-e, Inc\\Documents\\ParkEase.AuthService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50096D76-A7F8-D90A-ECC2-13FACBA7FA72}|ParkEase.AuthService\\ParkEase.AuthService.csproj|d:\\onedrive - innovative-e, inc\\documents\\parkease.authservice\\parkease.authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{50096D76-A7F8-D90A-ECC2-13FACBA7FA72}|ParkEase.AuthService\\ParkEase.AuthService.csproj|solutionrelative:parkease.authservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50096D76-A7F8-D90A-ECC2-13FACBA7FA72}|ParkEase.AuthService\\ParkEase.AuthService.csproj|d:\\onedrive - innovative-e, inc\\documents\\parkease.authservice\\parkease.authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50096D76-A7F8-D90A-ECC2-13FACBA7FA72}|ParkEase.AuthService\\ParkEase.AuthService.csproj|solutionrelative:parkease.authservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\OneDrive - Innovative-e, Inc\\Documents\\ParkEase.AuthService\\ParkEase.AuthService\\appsettings.json",
+              "RelativeDocumentMoniker": "ParkEase.AuthService\\appsettings.json",
+              "ToolTip": "D:\\OneDrive - Innovative-e, Inc\\Documents\\ParkEase.AuthService\\ParkEase.AuthService\\appsettings.json",
+              "RelativeToolTip": "ParkEase.AuthService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T09:23:56.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\OneDrive - Innovative-e, Inc\\Documents\\ParkEase.AuthService\\ParkEase.AuthService\\Program.cs",
+              "RelativeDocumentMoniker": "ParkEase.AuthService\\Program.cs",
+              "ToolTip": "D:\\OneDrive - Innovative-e, Inc\\Documents\\ParkEase.AuthService\\ParkEase.AuthService\\Program.cs",
+              "RelativeToolTip": "ParkEase.AuthService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T08:35:16.497Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
