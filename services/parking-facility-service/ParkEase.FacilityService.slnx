@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ParkEase.FacilityService/ParkEase.FacilityService.csproj" />
+  <Project Path="tests/ParkEase.FacilityService.Tests/ParkEase.FacilityService.Tests.csproj" />
+</Solution>
